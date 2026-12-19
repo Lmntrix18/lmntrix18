@@ -40,15 +40,11 @@ I build data-intensive applications and backend systems, with an interest in dis
 ## 💼 Experience
 Data Engineering | 3.5+ Years
 
---Built data pipelines using Python, Kafka, and Java-based ingestion systems.
-
---Worked with pipelines processing approximately 3 million messages.
-
---Developed ingestion workflows handling approximately 60 GB of data per day.
-
---Improved SQL query performance by up to 17×.
-
---Worked with PySpark, Airflow, AWS, Docker, and relational databases.
+- Built data pipelines using Python, Kafka, and Java-based ingestion systems.
+- Worked with pipelines processing approximately 3 million messages.
+- Developed ingestion workflows handling approximately 60 GB of data per day.
+- Improved SQL query performance by up to 17×.
+- Worked with PySpark, Airflow, AWS, Docker, and relational databases.
 
 ## 🚀 Featured Projects
 
