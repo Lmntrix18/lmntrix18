@@ -45,7 +45,7 @@ I build data-intensive applications and backend systems, with an interest in dis
 ## 🧠 Problem Solving
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-Knight-orange?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Ghetto2001/)
-
+![LeetCode Stats](assets/leetcode.png)
 **Contest Rating:** 2,000+
 ## 📚 Currently Learning
 
