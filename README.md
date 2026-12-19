@@ -8,7 +8,34 @@ I build data-intensive applications and backend systems, with an interest in dis
 
 ## 🛠️ Tech Stack
 
-*Coming soon*
+### Languages
+- Python
+- Java
+- SQL
+
+### Data Engineering
+- Apache Kafka
+- Apache Spark / PySpark
+- Apache Airflow
+- Data Pipelines
+- ETL / ELT
+
+### Backend Development
+- REST APIs
+- Object-Oriented Programming
+- Data Structures & Algorithms
+- API Design
+
+### Databases
+- MySQL
+- PostgreSQL
+- Microsoft SQL Server
+
+### Cloud & Tools
+- AWS
+- Docker
+- Git
+- Linux
 
 ## 💼 Experience
 
