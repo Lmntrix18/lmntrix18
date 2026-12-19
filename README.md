@@ -38,24 +38,6 @@ I build data-intensive applications and backend systems, with an interest in dis
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
-## 💼 Professional Experience
-
-### Software Engineer – Data Engineering & ML
-**Vegayan Systems Pvt. Ltd.** | Mumbai, India  
-`July 2023 – Present`
-
-- **High-Volume Data Processing:** Re-engineered Python/Kafka consumers with disk-backed queuing, parallel processing, and batched MySQL writes, reducing processing time from 10–12 minutes to approximately 3 minutes while processing ~3M messages (~16 GB) across ~400K ports.
-- **Streaming Data Pipelines:** Designed and implemented Java/Solace-based ingestion pipelines processing approximately **60 GB of network data daily**, using Bronze, Silver, and Gold data layers.
-- **Database Optimization:** Optimized SQL queries, stored procedures, and schemas across MySQL, MSSQL, and PostgreSQL, improving fault-processing time from ~2 minutes to 6–7 seconds (**~17× faster**).
-- **Backend Development:** Led backend architecture and implementation of a Service Order Management application, including order-processing workflows and notification services using Docker and AWS.
-- **Data Engineering & ML:** Built PySpark feature-engineering pipelines orchestrated with Apache Airflow, generating XGBoost failure predictions across five equipment vendors.
-
-### Web Development Intern
-**InnoBytes Technologies** | Pune, India  
-`January 2023 – June 2023`
-
-- Optimized PostgreSQL queries and indexes in a Node.js backend application, improving database query performance by approximately **20%**.
-
 ## 🚀 Featured Projects
 
 *Coming soon*
@@ -76,3 +58,4 @@ I build data-intensive applications and backend systems, with an interest in dis
 
 - [LinkedIn](https://www.linkedin.com/in/pratik-lokhande-i18/)
 - [GitHub](https://github.com/lmntrix18)
+  
