@@ -1,13 +1,10 @@
-# Hi, I'm Pratik 👋
+# Hi, I'm Pratik Lokhande 👋
 
 ### Data Engineer | Backend Developer
 
 I build data-intensive applications and backend systems, with an interest in distributed systems, scalable architectures, and problem-solving.
 
 ---
-
-## 🛠️ Tech Stack
-
 
 ## 🛠️ Tech Stack
 
