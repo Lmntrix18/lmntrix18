@@ -37,7 +37,7 @@ I build data-intensive applications and backend systems, with an interest in dis
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
-## 💼 Experience
+### 💼 Experience
 Data Engineering | 3.5+ Years
 
 - Built data pipelines using Python, Kafka, and Java-based ingestion systems.
