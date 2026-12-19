@@ -2,7 +2,7 @@
 
 ### Data Engineer | Backend Developer
 
-I build data-intensive applications and backend systems, with an interest in distributed systems, scalable architectures, and problem-solving.
+I’m a Software Engineer with **3.5+ years of experience** in Data Engineering, Backend Development, and Machine Learning. I build data-intensive applications, scalable data pipelines, and backend systems, with a strong interest in distributed systems, system design, and problem-solving.
 
 ---
 
