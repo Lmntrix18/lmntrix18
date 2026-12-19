@@ -40,7 +40,13 @@ I build data-intensive applications and backend systems, with an interest in dis
 
 ## 🚀 Featured Projects
 
-*Coming soon*
+### 🎮 [T-Rex Adventures](https://github.com/Lmntrix18/T-rex-Adventures-3D-Game)
+A 3D game built from scratch using Java and LWJGL, with OpenGL for graphics and OpenAL for audio.
+
+[▶️ Gameplay Video](https://youtu.be/0dHc5VBrkHA)
+
+### 🧩 [3D Maze Runner](https://github.com/Lmntrix18/3D-Maze-Runner)
+A simple 3D maze game developed in C++ using OpenGL and GLUT, with textured environments.
 
 ## 🧠 Problem Solving
 
