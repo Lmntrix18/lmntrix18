@@ -1,4 +1,4 @@
-# Hi, I'm Pratik Lokhande 👋
+#  Hi👋 , I'm Pratik Lokhande 
 
 ### Data Engineer | Backend Developer
 
