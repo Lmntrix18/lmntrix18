@@ -38,8 +38,17 @@ I build data-intensive applications and backend systems, with an interest in dis
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 ## 💼 Experience
+Data Engineering | 3.5+ Years
 
-*Coming soon*
+--Built data pipelines using Python, Kafka, and Java-based ingestion systems.
+
+--Worked with pipelines processing approximately 3 million messages.
+
+--Developed ingestion workflows handling approximately 60 GB of data per day.
+
+--Improved SQL query performance by up to 17×.
+
+--Worked with PySpark, Airflow, AWS, Docker, and relational databases.
 
 ## 🚀 Featured Projects
 
@@ -47,8 +56,9 @@ I build data-intensive applications and backend systems, with an interest in dis
 
 ## 🧠 Problem Solving
 
-*Coming soon*
+[![LeetCode](https://img.shields.io/badge/LeetCode-Knight-orange?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Ghetto2001/)
 
+**Contest Rating:** 2,000+
 ## 📚 Currently Learning
 
 - High-Level Design (HLD)
