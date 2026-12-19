@@ -62,7 +62,10 @@ A simple 3D maze game developed in C++ using OpenGL and GLUT, with textured envi
 
 ## 🔗 Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/in/pratik-lokhande-i18/)
-- [GitHub](https://github.com/lmntrix18)
-- [![Resume](https://img.shields.io/badge/Resume-View_PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/Lmntrix18/lmntrix18/blob/main/assets/Pratik_Lokhande_Resume_DE.pdf)
-  
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratik-lokhande-i18/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lmntrix18)
+
+[![Resume](https://img.shields.io/badge/Resume-View_PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/Lmntrix18/lmntrix18/blob/main/assets/Pratik_Lokhande_Resume_DE.pdf)
